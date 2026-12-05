@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T07:05:37.939415+09:00",
+  "collected_at": "2026-12-06T07:53:16.401873+09:00",
   "date": "2026-12-06",
   "main_url": "https://fms.fassto.ai/classic/cmn/main/main.do",
   "captured_api_count": 18,
@@ -45,17 +45,17 @@
       "content_type": "application/json;charset=utf-8"
     },
     {
-      "url": "https://fms.fassto.ai/classic/cmn/main/getExpirationDateManagementStatus.json",
-      "status": 200,
-      "content_type": "application/json;charset=utf-8"
-    },
-    {
       "url": "https://fms.fassto.ai/classic/cmn/main/mainInSch.json",
       "status": 200,
       "content_type": "application/json;charset=utf-8"
     },
     {
-      "url": "https://storage.happytalkio.com/chat_config/5/5000101676/general.json?refresh=29941805",
+      "url": "https://fms.fassto.ai/classic/cmn/main/getExpirationDateManagementStatus.json",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8"
+    },
+    {
+      "url": "https://storage.happytalkio.com/chat_config/5/5000101676/general.json?refresh=29941853",
       "status": 200,
       "content_type": "application/json"
     },
