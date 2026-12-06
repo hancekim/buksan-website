@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-06T12:25:50.365953+09:00",
+  "collected_at": "2026-12-06T12:40:50.532318+09:00",
   "date": "2026-12-06",
   "main_url": "https://fms.fassto.ai/classic/cmn/main/main.do",
-  "captured_api_count": 18,
+  "captured_api_count": 17,
   "captured_api_index": [
     {
-      "url": "https://fms.fassto.ai/classic/cmn/popup/checkServerMaintenance.json",
+      "url": "https://fms.fassto.ai/classic/cmn/main/channelIOList.json",
       "status": 200,
       "content_type": "application/json;charset=utf-8"
     },
     {
-      "url": "https://fms.fassto.ai/classic/cmn/main/channelIOList.json",
+      "url": "https://fms.fassto.ai/classic/cmn/popup/checkServerMaintenance.json",
       "status": 200,
       "content_type": "application/json;charset=utf-8"
     },
@@ -55,7 +55,7 @@
       "content_type": "application/json;charset=utf-8"
     },
     {
-      "url": "https://storage.happytalkio.com/chat_config/5/5000101676/general.json?refresh=29942126",
+      "url": "https://storage.happytalkio.com/chat_config/5/5000101676/general.json?refresh=29942140",
       "status": 200,
       "content_type": "application/json"
     },
@@ -86,11 +86,6 @@
     },
     {
       "url": "https://fms.fassto.ai/classic/stk/stk06/mainList.json",
-      "status": 200,
-      "content_type": "application/json;charset=utf-8"
-    },
-    {
-      "url": "https://fms.fassto.ai/classic/cmn/popup/checkServerMaintenance.json",
       "status": 200,
       "content_type": "application/json;charset=utf-8"
     }
