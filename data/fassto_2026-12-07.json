@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-07T12:59:30.995869+09:00",
+  "collected_at": "2026-12-07T14:19:30.716832+09:00",
   "date": "2026-12-07",
   "main_url": "https://fms.fassto.ai/classic/cmn/main/main.do",
   "captured_api_count": 17,
   "captured_api_index": [
     {
-      "url": "https://fms.fassto.ai/classic/cmn/popup/checkServerMaintenance.json",
+      "url": "https://fms.fassto.ai/classic/cmn/main/channelIOList.json",
       "status": 200,
       "content_type": "application/json;charset=utf-8"
     },
     {
-      "url": "https://fms.fassto.ai/classic/cmn/main/channelIOList.json",
+      "url": "https://fms.fassto.ai/classic/cmn/popup/checkServerMaintenance.json",
       "status": 200,
       "content_type": "application/json;charset=utf-8"
     },
@@ -55,7 +55,7 @@
       "content_type": "application/json;charset=utf-8"
     },
     {
-      "url": "https://storage.happytalkio.com/chat_config/5/5000101676/general.json?refresh=29943599",
+      "url": "https://storage.happytalkio.com/chat_config/5/5000101676/general.json?refresh=29943679",
       "status": 200,
       "content_type": "application/json"
     },
@@ -150,7 +150,7 @@
       "method": "POST",
       "post_data": "toDay=2026-12-07&defaultDayHour=2026-12-07+14%3A00%3A00&minDayHour=2026-12-07+17%3A00%3A00&pSign=%2B&tomorDayInterval=1&maxInterval=4",
       "len": 136,
-      "body_head": "{\"defaultDaySet\":{\"defaultDate\":\"2026-12-07\",\"minDate\":\"2026-12-07\",\"maxDate\":\"2026-12-11\",\"tomorDate\":\"2026-12-08\"},\"result\":\"success\"}"
+      "body_head": "{\"defaultDaySet\":{\"defaultDate\":\"2026-12-08\",\"minDate\":\"2026-12-07\",\"maxDate\":\"2026-12-11\",\"tomorDate\":\"2026-12-08\"},\"result\":\"success\"}"
     },
     {
       "url": "https://fms.fassto.ai/classic/stk/stk06/zoneList.json",
