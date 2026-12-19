@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20T00:06:51.899025+09:00",
+  "collected_at": "2026-12-20T04:12:16.965923+09:00",
   "date": "2026-12-20",
   "main_url": "https://fms.fassto.ai/classic/cmn/main/main.do",
   "captured_api_count": 0,
@@ -7,8 +7,8 @@
   "target_payloads": [],
   "report_source": {
     "date_range": [
-      "2026-12-12",
-      "2026-12-19"
+      "2026-12-13",
+      "2026-12-20"
     ],
     "outbound_count": 0,
     "outbound_keys": [],
